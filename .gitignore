@@ -1,0 +1,9 @@
+.DS_Store
+TaskSlip.app/
+dist/
+*.dmg
+*.zip
+hourly_tasks.json
+runtime.json
+state.json
+taskslip.lock
